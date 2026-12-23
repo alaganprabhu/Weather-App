@@ -159,7 +159,7 @@ function App() {
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span>Full-Stack Architecture: React.js + Node.js Express MVC API</span>
+            <span>Full-Stack Architecture: React.js + Node.js Express MVC API - Developed By Thamizh</span>
           </div>
 
           <div className="flex items-center gap-4">

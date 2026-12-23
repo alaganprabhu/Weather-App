@@ -15,7 +15,10 @@ const Navbar = ({ units, setUnits, onQuickCitySelect }) => {
           </div>
           <div>
             <h1 className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-sky-200 to-sky-400 bg-clip-text text-transparent">
-              SkyPulse Weather
+              SkyPulse Weather 
+              <div className='text-sm mr-0 mb-1'>
+              By Thamizh
+              </div>
             </h1>
             <p className="text-xs text-sky-200/60 font-medium flex items-center gap-1">
               <Sparkles className="w-3 h-3 text-sky-400" /> Real-Time Weather Intelligence
